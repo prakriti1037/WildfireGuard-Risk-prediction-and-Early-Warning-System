@@ -1,0 +1,597 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WildfireGuard - Wildfire Risk Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        🔥 WildfireGuard
+    </div>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#prediction">Prediction</a>
+        <a href="#map-section">Risk Map</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <span class="badge">
+                AI-BASED WILDFIRE MONITORING
+            </span>
+
+            <h1>
+                Wildfire Risk
+                <span>Prediction & Early Warning</span>
+            </h1>
+
+            <p>
+                Predict wildfire probability using weather,
+                vegetation, geographical and historical fire data.
+            </p>
+
+            <button onclick="scrollToPrediction()">
+                Start Prediction
+            </button>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="fire-icon">🔥</div>
+
+            <h3>WildfireGuard</h3>
+
+            <p>
+                Punjab Wildfire Risk Monitoring System
+            </p>
+
+            <div class="status">
+                ● System Ready
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DASHBOARD ================= -->
+
+<section id="dashboard" class="dashboard">
+
+    <h2>Wildfire Monitoring Dashboard</h2>
+
+    <p class="section-description">
+        Overview of wildfire-related information from the dataset.
+    </p>
+
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <div class="stat-icon">📊</div>
+            <h3 id="totalRecords">3000</h3>
+            <p>Total Records</p>
+        </div>
+
+
+        <div class="stat-card">
+            <div class="stat-icon">🔥</div>
+            <h3 id="fireRecords">-</h3>
+            <p>Fire Records</p>
+        </div>
+
+
+        <div class="stat-card">
+            <div class="stat-icon">⚠️</div>
+            <h3 id="highRiskRecords">-</h3>
+            <p>High Risk Records</p>
+        </div>
+
+
+        <div class="stat-card">
+            <div class="stat-icon">📍</div>
+            <h3>22</h3>
+            <p>Punjab Districts</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PREDICTION ================= -->
+
+<section id="prediction" class="prediction-section">
+
+    <div class="section-heading">
+
+        <span class="badge">
+            RISK PREDICTION
+        </span>
+
+        <h2>Enter Environmental Conditions</h2>
+
+        <p>
+            Enter the current conditions to estimate wildfire risk.
+        </p>
+
+    </div>
+
+
+    <div class="prediction-container">
+
+
+        <!-- INPUT FORM -->
+
+        <div class="input-card">
+
+            <h3>🌦️ Weather Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Temperature (°C)</label>
+                    <input
+                        type="number"
+                        id="temperature"
+                        placeholder="Example: 35.5"
+                        step="0.1"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Relative Humidity (%)</label>
+                    <input
+                        type="number"
+                        id="humidity"
+                        placeholder="Example: 52"
+                        step="0.1"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Wind Speed (km/h)</label>
+                    <input
+                        type="number"
+                        id="wind"
+                        placeholder="Example: 10"
+                        step="0.1"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Rainfall (mm / 24h)</label>
+                    <input
+                        type="number"
+                        id="rainfall"
+                        placeholder="Example: 0.4"
+                        step="0.1"
+                    >
+                </div>
+
+            </div>
+
+
+            <h3>🌱 Vegetation Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>NDVI</label>
+                    <input
+                        type="number"
+                        id="ndvi"
+                        placeholder="Example: 0.457"
+                        step="0.001"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>NDMI</label>
+                    <input
+                        type="number"
+                        id="ndmi"
+                        placeholder="Example: 0.041"
+                        step="0.001"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>NBR</label>
+                    <input
+                        type="number"
+                        id="nbr"
+                        placeholder="Example: 0.663"
+                        step="0.001"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Vegetation Dryness</label>
+                    <input
+                        type="number"
+                        id="dryness"
+                        placeholder="Example: 0.566"
+                        step="0.001"
+                    >
+                </div>
+
+            </div>
+
+
+            <h3>📍 Geographic Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>District</label>
+
+                    <select id="district">
+
+                        <option value="">Select District</option>
+
+                        <option>Firozpur</option>
+                        <option>Sangrur</option>
+                        <option>Muktsar</option>
+                        <option>Kapurthala</option>
+                        <option>Gurdaspur</option>
+                        <option>Shahid Bhagat Singh Nagar</option>
+                        <option>Sahibzada Ajit Singh Nagar</option>
+                        <option>Faridkot</option>
+                        <option>Bathinda</option>
+                        <option>Tarn Taran</option>
+                        <option>Barnala</option>
+                        <option>Ludhiana</option>
+                        <option>Fazilka</option>
+                        <option>Amritsar</option>
+                        <option>Patiala</option>
+                        <option>Jalandhar</option>
+                        <option>Pathankot</option>
+                        <option>Fatehgarh Sahib</option>
+                        <option>Hoshiarpur</option>
+                        <option>Rupnagar</option>
+                        <option>Moga</option>
+                        <option>Mansa</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Latitude</label>
+
+                    <input
+                        type="number"
+                        id="latitude"
+                        placeholder="Example: 30.74348"
+                        step="0.00001"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Longitude</label>
+
+                    <input
+                        type="number"
+                        id="longitude"
+                        placeholder="Example: 74.77503"
+                        step="0.00001"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Elevation (m)</label>
+
+                    <input
+                        type="number"
+                        id="elevation"
+                        placeholder="Example: 150"
+                        step="0.1"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <h3>🌾 Crop Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Crop Type</label>
+
+                    <select id="crop">
+
+                        <option>Paddy</option>
+                        <option>Wheat</option>
+                        <option>Other crop</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Crop Stage</label>
+
+                    <select id="cropStage">
+
+                        <option>Post-harvest</option>
+                        <option>Standing crop</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Days Since Harvest</label>
+
+                    <input
+                        type="number"
+                        id="daysHarvest"
+                        placeholder="Example: 29"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Stubble Burning Probability</label>
+
+                    <input
+                        type="number"
+                        id="stubbleProbability"
+                        placeholder="0 - 1"
+                        min="0"
+                        max="1"
+                        step="0.001"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="predict-button"
+                onclick="predictRisk()"
+            >
+                🔥 Predict Wildfire Risk
+            </button>
+
+        </div>
+
+
+        <!-- RESULT -->
+
+        <div class="result-card">
+
+            <h3>🔥 Prediction Result</h3>
+
+            <div class="risk-circle" id="riskCircle">
+
+                <span id="riskScore">--</span>
+
+                <small>/100</small>
+
+            </div>
+
+
+            <h2 id="riskLevel">
+                Waiting for prediction
+            </h2>
+
+
+            <div class="probability">
+
+                <span>Fire Probability</span>
+
+                <strong id="probability">
+                    --%
+                </strong>
+
+            </div>
+
+
+            <div class="result-info">
+
+                <div>
+                    <span>Alert Level</span>
+                    <strong id="alertLevel">--</strong>
+                </div>
+
+
+                <div>
+                    <span>Spread Risk</span>
+                    <strong id="spreadRisk">--</strong>
+                </div>
+
+            </div>
+
+
+            <div class="recommendation">
+
+                <h4>Recommended Action</h4>
+
+                <p id="recommendation">
+                    Enter environmental information and run prediction.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAP ================= -->
+
+<section id="map-section" class="map-section">
+
+    <div class="section-heading">
+
+        <span class="badge">
+            GEOGRAPHICAL MONITORING
+        </span>
+
+        <h2>Punjab Wildfire Risk Map</h2>
+
+        <p>
+            Geographic visualization of wildfire-related records.
+        </p>
+
+    </div>
+
+
+    <div id="map"></div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about-section">
+
+    <div class="about-content">
+
+        <span class="badge">
+            ABOUT THE PROJECT
+        </span>
+
+        <h2>What is WildfireGuard?</h2>
+
+        <p>
+            WildfireGuard is an AI-based wildfire risk prediction
+            and early warning system designed to estimate the
+            probability of wildfire occurrence in a geographical
+            region.
+        </p>
+
+        <p>
+            The system combines weather, vegetation, geographical,
+            agricultural and historical fire information to
+            calculate wildfire risk.
+        </p>
+
+
+        <div class="pipeline">
+
+            <div>🌦️ Weather</div>
+            <span>→</span>
+
+            <div>🌱 Vegetation</div>
+            <span>→</span>
+
+            <div>📍 Geography</div>
+            <span>→</span>
+
+            <div>🔥 Fire Data</div>
+            <span>→</span>
+
+            <div>🤖 ML Model</div>
+            <span>→</span>
+
+            <div>⚠️ Risk Alert</div>
+
+        </div>
+        <div class="project-mission">
+    <h3>🌾 Our Mission 🌍</h3>
+
+    <p>
+        🌱 Promoting sustainable agriculture in Punjab.
+        <br>
+        🔥 Identifying potential stubble-burning risk areas.
+        <br>
+        🌬️ Working towards cleaner air and a healthier environment.
+        <br>
+        🚜 Supporting farmers with technology-driven insights.
+    </p>
+        <div class="project-creators">
+    <p class="creator-label">🌾THE MINDS BEHIND WILDFIREGUARD🌾</p>
+
+    <h3>🌲 PRAKRITI</h3>
+    <h3>🌳 GAGANPREET SAINI</h3>
+
+    <p class="creator-role">
+        🌱 Creators of WildfireGuard Punjab 🔥
+    </p>
+</div>
+<div class="project-tagline">
+    🌍 BUILDING TECHNOLOGY FOR CLEANER AIR 🌍
+</div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 WildfireGuard | AI-Based Wildfire Risk Prediction
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
