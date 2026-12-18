@@ -1,0 +1,501 @@
+id,latitude,longitude,district,date,risk_level,temperature,humidity,wind_speed,fire_status
+1,31.3260,75.5762,Jalandhar,2026-10-10,Low,28,65,10,No Fire
+2,31.6340,74.8723,Amritsar,2026-10-10,Moderate,32,48,18,No Fire
+3,30.9010,75.8573,Ludhiana,2026-10-10,High,35,32,25,Fire Detected
+4,30.3398,76.3869,Patiala,2026-10-10,Very High,38,22,30,Fire Detected
+5,31.1048,77.1734,Demo Location,2026-10-10,High,34,30,20,Fire Detected
+6,30.9110,75.9087,Ludhiana,2026-10-15,Low,30,77,11,No Fire
+7,29.9944,75.3661,Mansa,2026-10-11,High,34,40,19,No Fire
+8,30.6635,74.7130,Faridkot,2026-10-16,Low,30,74,12,No Fire
+9,31.1032,76.1233,Shahid Bhagat Singh Nagar,2026-10-16,Moderate,33,58,21,No Fire
+10,30.3642,75.5341,Barnala,2026-10-12,High,36,31,20,No Fire
+11,32.3115,75.5935,Pathankot,2026-10-13,Moderate,32,44,11,No Fire
+12,30.5207,75.9044,Malerkotla,2026-10-12,Moderate,34,49,12,No Fire
+13,30.7438,76.7118,S.A.S. Nagar,2026-10-12,Moderate,32,44,20,No Fire
+14,31.4655,75.9016,Hoshiarpur,2026-10-15,High,37,41,20,Fire Detected
+15,30.7518,76.6792,S.A.S. Nagar,2026-10-10,Moderate,28,48,18,No Fire
+16,31.4616,74.8729,Tarn Taran,2026-10-15,Moderate,29,49,15,Fire Detected
+17,31.1414,76.0875,Shahid Bhagat Singh Nagar,2026-10-14,Moderate,32,44,16,No Fire
+18,32.3067,75.6165,Pathankot,2026-10-16,Very High,35,19,25,Fire Detected
+19,30.2354,75.8064,Sangrur,2026-10-10,Moderate,30,52,20,No Fire
+20,32.2556,75.6927,Pathankot,2026-10-15,Moderate,33,43,20,No Fire
+21,31.4581,74.9775,Tarn Taran,2026-10-10,High,33,41,22,No Fire
+22,32.0377,75.4570,Gurdaspur,2026-10-12,Moderate,28,45,11,Fire Detected
+23,29.9680,75.3549,Mansa,2026-10-12,Low,24,69,9,No Fire
+24,32.2398,75.6422,Pathankot,2026-10-12,Moderate,33,52,11,No Fire
+25,31.6147,74.8932,Amritsar,2026-10-10,High,36,43,19,No Fire
+26,31.4067,74.8896,Tarn Taran,2026-10-13,Very High,40,15,34,No Fire
+27,30.6981,74.7122,Faridkot,2026-10-13,Moderate,30,59,18,No Fire
+28,30.3456,76.4415,Patiala,2026-10-15,Very High,36,23,26,Fire Detected
+29,30.6446,74.8094,Faridkot,2026-10-16,Moderate,29,40,19,No Fire
+30,30.2755,75.8369,Sangrur,2026-10-13,Moderate,31,58,10,No Fire
+31,31.6803,74.8577,Amritsar,2026-10-11,Moderate,29,57,20,No Fire
+32,30.7143,74.7192,Faridkot,2026-10-16,Low,25,67,10,No Fire
+33,30.8537,75.8317,Ludhiana,2026-10-13,Very High,37,30,23,Fire Detected
+34,30.2967,76.3389,Patiala,2026-10-15,Very High,35,17,28,Fire Detected
+35,31.5228,75.9206,Hoshiarpur,2026-10-14,Very High,39,25,31,Fire Detected
+36,30.8872,75.8772,Ludhiana,2026-10-11,High,33,35,25,No Fire
+37,30.9153,75.8527,Ludhiana,2026-10-13,Moderate,33,43,16,No Fire
+38,30.4988,74.5581,Sri Muktsar Sahib,2026-10-13,High,35,28,24,Fire Detected
+39,30.4230,74.5205,Sri Muktsar Sahib,2026-10-12,Low,27,53,10,No Fire
+40,31.6032,74.9102,Amritsar,2026-10-13,Moderate,30,56,18,No Fire
+41,31.3934,75.4145,Kapurthala,2026-10-12,High,38,34,20,No Fire
+42,30.3945,74.0335,Fazilka,2026-10-12,Very High,38,25,37,Fire Detected
+43,30.4239,75.5047,Barnala,2026-10-12,Moderate,34,59,11,No Fire
+44,31.4437,74.9406,Tarn Taran,2026-10-10,Very High,41,27,34,Fire Detected
+45,30.7071,76.6738,S.A.S. Nagar,2026-10-13,High,33,37,26,Fire Detected
+46,30.5112,74.4881,Sri Muktsar Sahib,2026-10-13,High,36,26,28,No Fire
+47,31.0776,76.1010,Shahid Bhagat Singh Nagar,2026-10-12,High,32,27,24,No Fire
+48,30.3426,76.4395,Patiala,2026-10-13,Low,26,77,11,No Fire
+49,31.3937,75.3918,Kapurthala,2026-10-11,Very High,40,17,24,Fire Detected
+50,31.4070,75.3723,Kapurthala,2026-10-10,Moderate,33,52,17,No Fire
+51,30.7091,76.6754,S.A.S. Nagar,2026-10-10,Moderate,34,47,10,Fire Detected
+52,30.4768,74.5101,Sri Muktsar Sahib,2026-10-11,Very High,35,31,31,Fire Detected
+53,31.1007,76.1307,Shahid Bhagat Singh Nagar,2026-10-15,Moderate,33,50,11,Fire Detected
+54,30.3282,76.3368,Patiala,2026-10-10,High,37,28,22,Fire Detected
+55,30.5791,75.9338,Malerkotla,2026-10-10,Low,30,52,4,No Fire
+56,31.3674,75.3411,Kapurthala,2026-10-15,Moderate,33,50,14,No Fire
+57,30.2288,74.9883,Bathinda,2026-10-15,Low,27,61,11,No Fire
+58,30.3746,73.9831,Fazilka,2026-10-15,Low,24,77,8,No Fire
+59,30.7186,76.7043,S.A.S. Nagar,2026-10-12,Moderate,30,50,20,No Fire
+60,30.9574,76.5840,Rupnagar,2026-10-13,Very High,38,24,25,Fire Detected
+61,30.8829,75.8081,Ludhiana,2026-10-16,High,32,33,22,Fire Detected
+62,30.7423,76.7184,S.A.S. Nagar,2026-10-10,Moderate,33,59,14,No Fire
+63,31.1046,76.0957,Shahid Bhagat Singh Nagar,2026-10-16,Very High,37,16,22,Fire Detected
+64,30.4993,74.5597,Sri Muktsar Sahib,2026-10-11,High,38,31,27,Fire Detected
+65,30.0053,75.4272,Mansa,2026-10-15,Very High,38,27,28,No Fire
+66,31.0960,76.1098,Shahid Bhagat Singh Nagar,2026-10-14,Moderate,34,48,18,No Fire
+67,32.2610,75.6219,Pathankot,2026-10-10,Moderate,28,46,19,No Fire
+68,30.3571,75.5633,Barnala,2026-10-10,Low,26,53,8,No Fire
+69,30.8598,75.1356,Moga,2026-10-15,High,37,38,27,Fire Detected
+70,30.2147,75.8038,Sangrur,2026-10-16,High,36,39,18,Fire Detected
+71,30.9398,75.8512,Ludhiana,2026-10-10,High,37,39,25,No Fire
+72,30.9554,74.6433,Ferozepur,2026-10-13,Moderate,29,58,15,No Fire
+73,32.2693,75.6044,Pathankot,2026-10-13,Low,24,56,4,No Fire
+74,30.3483,76.4250,Patiala,2026-10-13,Low,29,73,9,No Fire
+75,30.9246,75.8770,Ludhiana,2026-10-10,High,33,25,21,Fire Detected
+76,31.6275,74.8989,Amritsar,2026-10-10,Moderate,32,51,12,No Fire
+77,32.2738,75.6613,Pathankot,2026-10-10,Very High,41,15,23,No Fire
+78,30.6801,76.3737,Fatehgarh Sahib,2026-10-14,Moderate,34,48,12,No Fire
+79,31.4967,75.9629,Hoshiarpur,2026-10-12,Low,26,58,12,No Fire
+80,30.7710,75.1757,Moga,2026-10-10,Moderate,29,53,13,No Fire
+81,30.4149,75.5326,Barnala,2026-10-12,Low,28,52,5,No Fire
+82,30.6450,76.3520,Fatehgarh Sahib,2026-10-16,Moderate,30,52,13,Fire Detected
+83,30.1893,74.9207,Bathinda,2026-10-15,Very High,39,19,23,Fire Detected
+84,29.9514,75.4360,Mansa,2026-10-15,High,32,25,16,Fire Detected
+85,30.1971,75.8467,Sangrur,2026-10-15,Moderate,30,48,16,No Fire
+86,31.3114,75.5272,Jalandhar,2026-10-14,Moderate,34,45,18,No Fire
+87,32.2759,75.6866,Pathankot,2026-10-16,Low,25,68,5,No Fire
+88,30.2057,75.8939,Sangrur,2026-10-15,Moderate,29,42,20,Fire Detected
+89,32.0564,75.4315,Gurdaspur,2026-10-13,Moderate,29,56,12,No Fire
+90,31.0036,76.5097,Rupnagar,2026-10-13,Low,28,54,4,No Fire
+91,30.7305,76.7160,S.A.S. Nagar,2026-10-13,Moderate,34,54,14,No Fire
+92,30.2864,75.8095,Sangrur,2026-10-16,Moderate,34,41,10,No Fire
+93,29.9486,75.3745,Mansa,2026-10-14,High,32,39,19,No Fire
+94,32.2551,75.6528,Pathankot,2026-10-14,Low,29,77,11,No Fire
+95,32.0162,75.3571,Gurdaspur,2026-10-10,High,32,31,17,Fire Detected
+96,32.0780,75.3560,Gurdaspur,2026-10-14,High,32,38,18,Fire Detected
+97,31.4677,75.9579,Hoshiarpur,2026-10-14,Low,27,57,10,No Fire
+98,30.5132,74.5200,Sri Muktsar Sahib,2026-10-14,Low,23,65,7,No Fire
+99,30.9479,76.5726,Rupnagar,2026-10-12,Low,26,69,8,No Fire
+100,30.7421,76.7519,S.A.S. Nagar,2026-10-12,High,36,40,23,Fire Detected
+102,31.1260,76.1490,Shahid Bhagat Singh Nagar,2026-10-11,Moderate,32,51,17,No Fire
+103,30.3870,75.5600,Barnala,2026-10-12,Very High,39,20,29,Fire Detected
+104,32.3340,75.6190,Pathankot,2026-10-13,High,36,35,24,Fire Detected
+105,30.5430,75.9300,Malerkotla,2026-10-14,Low,28,75,10,No Fire
+106,30.7660,76.7370,S.A.S. Nagar,2026-10-15,Moderate,32,54,16,No Fire
+107,31.4880,75.9280,Hoshiarpur,2026-10-16,High,37,36,23,No Fire
+108,31.4850,74.8990,Tarn Taran,2026-10-17,Very High,40,19,30,Fire Detected
+109,30.2590,75.8330,Sangrur,2026-10-18,Low,29,72,11,No Fire
+110,31.4050,75.4470,Kapurthala,2026-10-19,Moderate,33,50,17,No Fire
+111,30.2390,74.9590,Bathinda,2026-10-20,High,36,34,24,Fire Detected
+112,30.9580,74.6460,Firozpur,2026-10-21,Very High,39,18,31,Fire Detected
+113,32.0700,75.4390,Gurdaspur,2026-10-22,Moderate,32,49,16,No Fire
+114,30.9950,76.5460,Rupnagar,2026-10-23,High,37,33,23,No Fire
+115,30.4300,74.0580,Fazilka,2026-10-24,Low,28,76,10,No Fire
+116,30.5010,74.5470,Sri Muktsar Sahib,2026-10-25,Very High,40,17,32,Fire Detected
+117,30.6650,76.4280,Fatehgarh Sahib,2026-10-26,Moderate,33,51,18,No Fire
+118,31.3540,75.6090,Jalandhar,2026-10-27,High,36,35,22,No Fire
+119,31.6630,74.9060,Amritsar,2026-10-28,Very High,39,20,30,Fire Detected
+120,30.9300,75.8890,Ludhiana,2026-10-29,Low,29,74,11,No Fire
+121,30.3690,76.4190,Patiala,2026-10-30,Moderate,32,52,16,No Fire
+122,30.0230,75.3990,Mansa,2026-10-10,High,36,33,24,Fire Detected
+123,30.6910,74.7460,Faridkot,2026-10-11,Very High,40,18,31,Fire Detected
+124,31.1320,76.1560,Shahid Bhagat Singh Nagar,2026-10-12,Low,28,73,10,No Fire
+125,30.3930,75.5670,Barnala,2026-10-13,Moderate,33,50,17,No Fire
+126,32.3400,75.6260,Pathankot,2026-10-14,High,37,34,25,Fire Detected
+127,30.5490,75.9370,Malerkotla,2026-10-15,Very High,39,19,30,Fire Detected
+128,30.7720,76.7440,S.A.S. Nagar,2026-10-16,Low,29,76,11,No Fire
+129,31.4940,75.9350,Hoshiarpur,2026-10-17,Moderate,32,53,16,No Fire
+130,31.4910,74.9060,Tarn Taran,2026-10-18,High,36,35,23,No Fire
+131,30.2650,75.8400,Sangrur,2026-10-19,Very High,40,18,32,Fire Detected
+132,31.4110,75.4540,Kapurthala,2026-10-20,Low,28,74,10,No Fire
+133,30.2450,74.9660,Bathinda,2026-10-21,Moderate,33,49,17,No Fire
+134,30.9640,74.6530,Firozpur,2026-10-22,High,37,32,24,Fire Detected
+135,32.0760,75.4460,Gurdaspur,2026-10-23,Very High,39,20,30,Fire Detected
+136,31.0010,76.5530,Rupnagar,2026-10-24,Low,29,75,11,No Fire
+137,30.4360,74.0650,Fazilka,2026-10-25,Moderate,32,51,16,No Fire
+138,30.5070,74.5540,Sri Muktsar Sahib,2026-10-26,High,36,34,23,Fire Detected
+139,30.6710,76.4350,Fatehgarh Sahib,2026-10-27,Very High,40,17,31,Fire Detected
+140,31.3600,75.6160,Jalandhar,2026-10-28,Low,28,77,10,No Fire
+141,31.6690,74.9130,Amritsar,2026-10-29,Moderate,33,52,17,No Fire
+142,30.9360,75.8960,Ludhiana,2026-10-30,High,37,35,24,Fire Detected
+143,30.3750,76.4260,Patiala,2026-10-10,Very High,39,19,30,Fire Detected
+144,30.0290,75.4060,Mansa,2026-10-11,Low,29,72,11,No Fire
+145,30.6970,74.7530,Faridkot,2026-10-12,Moderate,32,50,16,No Fire
+146,31.1380,76.1630,Shahid Bhagat Singh Nagar,2026-10-13,High,36,34,23,Fire Detected
+147,30.3990,75.5740,Barnala,2026-10-14,Very High,40,18,31,Fire Detected
+148,32.3460,75.6330,Pathankot,2026-10-15,Low,28,75,10,No Fire
+149,30.5550,75.9440,Malerkotla,2026-10-16,Moderate,33,53,17,No Fire
+150,30.7780,76.7510,S.A.S. Nagar,2026-10-17,High,37,33,24,No Fire
+151,31.5000,75.9420,Hoshiarpur,2026-10-18,Very High,39,20,30,Fire Detected
+152,31.4970,74.9130,Tarn Taran,2026-10-19,Low,29,74,11,No Fire
+153,30.2710,75.8470,Sangrur,2026-10-20,Moderate,32,52,16,No Fire
+154,31.4170,75.4610,Kapurthala,2026-10-21,High,36,35,23,Fire Detected
+155,30.2510,74.9730,Bathinda,2026-10-22,Very High,40,17,32,Fire Detected
+156,30.9700,74.6600,Firozpur,2026-10-23,Low,28,76,10,No Fire
+157,32.0820,75.4530,Gurdaspur,2026-10-24,Moderate,33,50,17,No Fire
+158,31.0070,76.5600,Rupnagar,2026-10-25,High,37,34,24,No Fire
+159,30.4420,74.0720,Fazilka,2026-10-26,Very High,39,19,30,Fire Detected
+160,30.5130,74.5610,Sri Muktsar Sahib,2026-10-27,Low,29,75,11,No Fire
+161,30.6770,76.4420,Fatehgarh Sahib,2026-10-28,Moderate,32,54,16,No Fire
+162,31.3660,75.6230,Jalandhar,2026-10-29,High,36,33,23,Fire Detected
+163,31.6750,74.9200,Amritsar,2026-10-30,Very High,40,18,31,Fire Detected
+164,30.9420,75.9030,Ludhiana,2026-10-10,Low,28,74,10,No Fire
+165,30.3810,76.4330,Patiala,2026-10-11,Moderate,33,51,17,No Fire
+166,30.0350,75.4130,Mansa,2026-10-12,High,37,35,24,Fire Detected
+167,30.7030,74.7600,Faridkot,2026-10-13,Very High,39,20,30,Fire Detected
+168,31.1440,76.1700,Shahid Bhagat Singh Nagar,2026-10-14,Low,29,73,11,No Fire
+169,30.4050,75.5810,Barnala,2026-10-15,Moderate,32,52,16,No Fire
+170,32.3520,75.6400,Pathankot,2026-10-16,High,36,34,23,Fire Detected
+171,30.5610,75.9510,Malerkotla,2026-10-17,Very High,40,17,32,Fire Detected
+172,30.7840,76.7580,S.A.S. Nagar,2026-10-18,Low,28,75,10,No Fire
+173,31.5060,75.9490,Hoshiarpur,2026-10-19,Moderate,33,49,17,No Fire
+174,31.5030,74.9200,Tarn Taran,2026-10-20,High,37,33,24,Fire Detected
+175,30.2770,75.8540,Sangrur,2026-10-21,Very High,39,19,30,Fire Detected
+176,31.4230,75.4680,Kapurthala,2026-10-22,Low,29,76,11,No Fire
+177,30.2570,74.9800,Bathinda,2026-10-23,Moderate,32,53,16,No Fire
+178,30.9760,74.6670,Firozpur,2026-10-24,High,36,35,23,No Fire
+179,32.0880,75.4600,Gurdaspur,2026-10-25,Very High,40,18,31,Fire Detected
+180,31.0130,76.5670,Rupnagar,2026-10-26,Low,28,74,10,No Fire
+181,30.4480,74.0790,Fazilka,2026-10-27,Moderate,33,50,17,No Fire
+182,30.5190,74.5680,Sri Muktsar Sahib,2026-10-28,High,37,34,24,Fire Detected
+183,30.6830,76.4490,Fatehgarh Sahib,2026-10-29,Very High,39,20,30,Fire Detected
+184,31.3720,75.6300,Jalandhar,2026-10-30,Low,29,75,11,No Fire
+185,31.6810,74.9270,Amritsar,2026-10-10,Moderate,32,52,16,No Fire
+186,30.9480,75.9100,Ludhiana,2026-10-11,High,36,34,23,Fire Detected
+187,30.3870,76.4400,Patiala,2026-10-12,Very High,40,17,32,Fire Detected
+188,30.0410,75.4200,Mansa,2026-10-13,Low,28,76,10,No Fire
+189,30.7090,74.7670,Faridkot,2026-10-14,Moderate,33,51,17,No Fire
+190,31.1500,76.1770,Shahid Bhagat Singh Nagar,2026-10-15,High,37,33,24,Fire Detected
+191,30.4110,75.5880,Barnala,2026-10-16,Very High,39,19,30,Fire Detected
+192,32.3580,75.6470,Pathankot,2026-10-17,Low,29,74,11,No Fire
+193,30.5670,75.9580,Malerkotla,2026-10-18,Moderate,32,53,16,No Fire
+194,30.7900,76.7650,S.A.S. Nagar,2026-10-19,High,36,35,23,No Fire
+195,31.5120,75.9560,Hoshiarpur,2026-10-20,Very High,40,18,31,Fire Detected
+196,31.5090,74.9270,Tarn Taran,2026-10-21,Low,28,75,10,No Fire
+197,30.2830,75.8610,Sangrur,2026-10-22,Moderate,33,49,17,No Fire
+198,31.4290,75.4750,Kapurthala,2026-10-23,High,37,34,24,Fire Detected
+199,30.2630,74.9870,Bathinda,2026-10-24,Very High,39,20,30,Fire Detected
+200,30.9820,74.6740,Firozpur,2026-10-25,Low,29,73,11,No Fire
+201,32.0940,75.4670,Gurdaspur,2026-10-26,Moderate,32,52,16,No Fire
+202,31.0190,76.5740,Rupnagar,2026-10-27,High,36,34,23,Fire Detected
+203,30.4540,74.0860,Fazilka,2026-10-28,Very High,40,17,32,Fire Detected
+204,30.5250,74.5750,Sri Muktsar Sahib,2026-10-29,Low,28,76,10,No Fire
+205,30.6890,76.4560,Fatehgarh Sahib,2026-10-30,Moderate,33,50,17,No Fire
+206,31.3780,75.6370,Jalandhar,2026-10-10,High,37,35,24,Fire Detected
+207,31.6870,74.9340,Amritsar,2026-10-11,Very High,39,19,30,Fire Detected
+208,30.9540,75.9170,Ludhiana,2026-10-12,Low,29,74,11,No Fire
+209,30.3930,76.4470,Patiala,2026-10-13,Moderate,32,53,16,No Fire
+210,30.0470,75.4270,Mansa,2026-10-14,High,36,35,23,Fire Detected
+211,30.7150,74.7740,Faridkot,2026-10-15,Very High,40,18,31,Fire Detected
+212,31.1560,76.1840,Shahid Bhagat Singh Nagar,2026-10-16,Low,28,75,10,No Fire
+213,30.4170,75.5950,Barnala,2026-10-17,Moderate,33,51,17,No Fire
+214,32.3640,75.6540,Pathankot,2026-10-18,High,37,34,24,Fire Detected
+215,30.5730,75.9650,Malerkotla,2026-10-19,Very High,39,20,30,Fire Detected
+216,30.7960,76.7720,S.A.S. Nagar,2026-10-20,Low,29,73,11,No Fire
+217,31.5180,75.9630,Hoshiarpur,2026-10-21,Moderate,32,52,16,No Fire
+218,31.5150,74.9340,Tarn Taran,2026-10-22,High,36,34,23,Fire Detected
+219,30.2890,75.8680,Sangrur,2026-10-23,Very High,40,17,32,Fire Detected
+220,31.4350,75.4820,Kapurthala,2026-10-24,Low,28,76,10,No Fire
+221,30.2690,74.9940,Bathinda,2026-10-25,Moderate,33,50,17,No Fire
+222,30.9880,74.6810,Firozpur,2026-10-26,High,37,35,24,Fire Detected
+223,32.1000,75.4740,Gurdaspur,2026-10-27,Very High,39,19,30,Fire Detected
+224,31.0250,76.5810,Rupnagar,2026-10-28,Low,29,74,11,No Fire
+225,30.4600,74.0930,Fazilka,2026-10-29,Moderate,32,53,16,No Fire
+226,30.5310,74.5820,Sri Muktsar Sahib,2026-10-30,High,36,35,23,Fire Detected
+227,30.6950,76.4630,Fatehgarh Sahib,2026-10-10,Very High,40,18,31,Fire Detected
+228,31.3840,75.6440,Jalandhar,2026-10-11,Low,28,75,10,No Fire
+229,31.6930,74.9410,Amritsar,2026-10-12,Moderate,33,51,17,No Fire
+230,30.9600,75.9240,Ludhiana,2026-10-13,High,37,33,24,Fire Detected
+231,30.3990,76.4540,Patiala,2026-10-14,Very High,39,20,30,Fire Detected
+232,30.0530,75.4340,Mansa,2026-10-15,Low,29,76,11,No Fire
+233,30.7210,74.7810,Faridkot,2026-10-16,Moderate,32,52,16,No Fire
+234,31.1620,76.1910,Shahid Bhagat Singh Nagar,2026-10-17,High,36,34,23,Fire Detected
+235,30.4230,75.6020,Barnala,2026-10-18,Very High,40,17,32,Fire Detected
+236,32.3700,75.6610,Pathankot,2026-10-19,Low,28,74,10,No Fire
+237,30.5790,75.9720,Malerkotla,2026-10-20,Moderate,33,50,17,No Fire
+238,30.8020,76.7790,S.A.S. Nagar,2026-10-21,High,37,35,24,Fire Detected
+239,31.5240,75.9700,Hoshiarpur,2026-10-22,Very High,39,19,30,Fire Detected
+240,31.5210,74.9410,Tarn Taran,2026-10-23,Low,29,75,11,No Fire
+241,30.2950,75.8750,Sangrur,2026-10-24,Moderate,32,53,16,No Fire
+242,31.4410,75.4890,Kapurthala,2026-10-25,High,36,35,23,Fire Detected
+243,30.2750,75.0010,Bathinda,2026-10-26,Very High,40,18,31,Fire Detected
+244,30.9940,74.6880,Firozpur,2026-10-27,Low,28,76,10,No Fire
+245,32.1060,75.4810,Gurdaspur,2026-10-28,Moderate,33,51,17,No Fire
+246,31.0310,76.5880,Rupnagar,2026-10-29,High,37,34,24,Fire Detected
+247,30.4660,74.1000,Fazilka,2026-10-30,Very High,39,20,30,Fire Detected
+248,30.5370,74.5890,Sri Muktsar Sahib,2026-10-10,Low,29,73,11,No Fire
+249,30.7010,76.4700,Fatehgarh Sahib,2026-10-11,Moderate,32,52,16,No Fire
+250,31.3900,75.6510,Jalandhar,2026-10-12,High,36,34,23,Fire Detected
+251,31.6990,74.9480,Amritsar,2026-10-13,Very High,40,17,32,Fire Detected
+252,30.9660,75.9310,Ludhiana,2026-10-14,Low,28,75,10,No Fire
+253,30.4050,76.4610,Patiala,2026-10-15,Moderate,33,50,17,No Fire
+254,30.0590,75.4410,Mansa,2026-10-16,High,37,35,24,Fire Detected
+255,30.7270,74.7880,Faridkot,2026-10-17,Very High,39,19,30,Fire Detected
+256,31.1680,76.1980,Shahid Bhagat Singh Nagar,2026-10-18,Low,29,74,11,No Fire
+257,30.4290,75.6090,Barnala,2026-10-19,Moderate,32,53,16,No Fire
+258,32.3760,75.6680,Pathankot,2026-10-20,High,36,35,23,Fire Detected
+259,30.5850,75.9790,Malerkotla,2026-10-21,Very High,40,18,31,Fire Detected
+260,30.8080,76.7860,S.A.S. Nagar,2026-10-22,Low,28,74,10,No Fire
+261,31.5300,75.9770,Hoshiarpur,2026-10-23,Moderate,33,51,17,No Fire
+262,31.5270,74.9480,Tarn Taran,2026-10-24,High,37,34,24,Fire Detected
+263,30.3010,75.8820,Sangrur,2026-10-25,Very High,39,20,30,Fire Detected
+264,31.4470,75.4960,Kapurthala,2026-10-26,Low,29,75,11,No Fire
+265,30.2810,75.0080,Bathinda,2026-10-27,Moderate,32,52,16,No Fire
+266,31.0000,74.6950,Firozpur,2026-10-28,High,36,34,23,Fire Detected
+267,32.1120,75.4880,Gurdaspur,2026-10-29,Very High,40,17,32,Fire Detected
+268,31.0370,76.5950,Rupnagar,2026-10-30,Low,28,76,10,No Fire
+269,30.4720,74.1070,Fazilka,2026-10-10,Moderate,33,50,17,No Fire
+270,30.5430,74.5960,Sri Muktsar Sahib,2026-10-11,High,37,35,24,Fire Detected
+271,30.7070,76.4770,Fatehgarh Sahib,2026-10-12,Very High,39,19,30,Fire Detected
+272,31.3960,75.6580,Jalandhar,2026-10-13,Low,29,74,11,No Fire
+273,31.7050,74.9550,Amritsar,2026-10-14,Moderate,32,53,16,No Fire
+274,30.9720,75.9380,Ludhiana,2026-10-15,High,36,35,23,Fire Detected
+275,30.4110,76.4680,Patiala,2026-10-16,Very High,40,18,31,Fire Detected
+276,30.0650,75.4480,Mansa,2026-10-17,Low,28,75,10,No Fire
+277,30.7330,74.7950,Faridkot,2026-10-18,Moderate,33,51,17,No Fire
+278,31.1740,76.2050,Shahid Bhagat Singh Nagar,2026-10-19,High,37,34,24,Fire Detected
+279,30.4350,75.6160,Barnala,2026-10-20,Very High,39,20,30,Fire Detected
+280,32.3820,75.6750,Pathankot,2026-10-21,Low,29,73,11,No Fire
+281,30.5910,75.9860,Malerkotla,2026-10-22,Moderate,32,52,16,No Fire
+282,30.8140,76.7930,S.A.S. Nagar,2026-10-23,High,36,34,23,Fire Detected
+283,31.5360,75.9840,Hoshiarpur,2026-10-24,Very High,40,17,32,Fire Detected
+284,31.5330,74.9550,Tarn Taran,2026-10-25,Low,28,76,10,No Fire
+285,30.3070,75.8890,Sangrur,2026-10-26,Moderate,33,50,17,No Fire
+286,31.4530,75.5030,Kapurthala,2026-10-27,High,37,35,24,Fire Detected
+287,30.2870,75.0150,Bathinda,2026-10-28,Very High,39,19,30,Fire Detected
+288,31.0060,74.7020,Firozpur,2026-10-29,Low,29,74,11,No Fire
+289,32.1180,75.4950,Gurdaspur,2026-10-30,Moderate,32,53,16,No Fire
+290,31.0430,76.6020,Rupnagar,2026-10-10,High,36,35,23,Fire Detected
+291,30.4780,74.1140,Fazilka,2026-10-11,Very High,40,18,31,Fire Detected
+292,30.5490,74.6030,Sri Muktsar Sahib,2026-10-12,Low,28,75,10,No Fire
+293,30.7130,76.4840,Fatehgarh Sahib,2026-10-13,Moderate,33,51,17,No Fire
+294,31.4020,75.6650,Jalandhar,2026-10-14,High,37,34,24,Fire Detected
+295,31.7110,74.9620,Amritsar,2026-10-15,Very High,39,20,30,Fire Detected
+296,30.9780,75.9450,Ludhiana,2026-10-16,Low,29,74,11,No Fire
+297,30.4170,76.4750,Patiala,2026-10-17,Moderate,32,52,16,No Fire
+298,30.0710,75.4550,Mansa,2026-10-18,High,36,34,23,Fire Detected
+299,30.7390,74.8020,Faridkot,2026-10-19,Very High,40,17,32,Fire Detected
+300,31.1800,76.2120,Shahid Bhagat Singh Nagar,2026-10-20,Low,28,76,10,No Fire301,30.7452,74.8091,Faridkot,2026-10-21,High,36,34,23,No Fire
+302,31.1864,76.2195,Shahid Bhagat Singh Nagar,2026-10-22,Moderate,32,51,17,No Fire
+303,30.4418,75.6234,Barnala,2026-10-23,Very High,39,20,29,Fire Detected
+304,32.3882,75.6821,Pathankot,2026-10-24,High,36,35,24,Fire Detected
+305,30.5974,75.9932,Malerkotla,2026-10-25,Low,28,75,10,No Fire
+306,30.8206,76.8004,S.A.S. Nagar,2026-10-26,Moderate,32,54,16,No Fire
+307,31.5428,75.9915,Hoshiarpur,2026-10-27,High,37,36,23,No Fire
+308,31.5391,74.9624,Tarn Taran,2026-10-28,Very High,40,19,30,Fire Detected
+309,30.3136,75.8962,Sangrur,2026-10-29,Low,29,72,11,No Fire
+310,31.4595,75.5102,Kapurthala,2026-10-30,Moderate,33,50,17,No Fire
+311,30.2931,75.0224,Bathinda,2026-10-21,High,36,34,24,Fire Detected
+312,31.0128,74.7093,Firozpur,2026-10-22,Very High,39,18,31,Fire Detected
+313,32.1245,75.5026,Gurdaspur,2026-10-23,Moderate,32,49,16,No Fire
+314,31.0492,76.6094,Rupnagar,2026-10-24,High,37,33,23,No Fire
+315,30.4841,74.1215,Fazilka,2026-10-25,Low,28,76,10,No Fire
+316,30.5558,74.6107,Sri Muktsar Sahib,2026-10-26,Very High,40,17,32,Fire Detected
+317,30.7193,76.4912,Fatehgarh Sahib,2026-10-27,Moderate,33,51,18,No Fire
+318,31.4085,75.6723,Jalandhar,2026-10-28,High,36,35,22,No Fire
+319,31.7174,74.9695,Amritsar,2026-10-29,Very High,39,20,30,Fire Detected
+320,30.9841,75.9526,Ludhiana,2026-10-30,Low,29,74,11,No Fire
+321,30.4237,76.4821,Patiala,2026-10-21,Moderate,32,52,16,No Fire
+322,30.0774,75.4628,Mansa,2026-10-22,High,36,33,24,Fire Detected
+323,30.7519,74.8165,Faridkot,2026-10-23,Very High,40,18,31,Fire Detected
+324,31.1931,76.2268,Shahid Bhagat Singh Nagar,2026-10-24,Low,28,73,10,No Fire
+325,30.4485,75.6309,Barnala,2026-10-25,Moderate,33,50,17,No Fire
+326,32.3948,75.6894,Pathankot,2026-10-26,High,37,34,25,Fire Detected
+327,30.6042,76.0001,Malerkotla,2026-10-27,Very High,39,19,30,Fire Detected
+328,30.8273,76.8072,S.A.S. Nagar,2026-10-28,Low,29,76,11,No Fire
+329,31.5495,75.9982,Hoshiarpur,2026-10-29,Moderate,32,53,16,No Fire
+330,31.5458,74.9691,Tarn Taran,2026-10-30,High,36,35,23,No Fire
+331,30.3201,75.9034,Sangrur,2026-10-21,Very High,40,18,32,Fire Detected
+332,31.4662,75.5174,Kapurthala,2026-10-22,Low,28,74,10,No Fire
+333,30.2998,75.0296,Bathinda,2026-10-23,Moderate,32,49,17,No Fire
+334,31.0195,74.7162,Firozpur,2026-10-24,High,37,32,24,Fire Detected
+335,32.1308,75.5093,Gurdaspur,2026-10-25,Very High,39,20,30,Fire Detected
+336,31.0556,76.6161,Rupnagar,2026-10-26,Low,29,75,11,No Fire
+337,30.4905,74.1282,Fazilka,2026-10-27,Moderate,32,51,16,No Fire
+338,30.5621,74.6174,Sri Muktsar Sahib,2026-10-28,High,36,34,23,Fire Detected
+339,30.7256,76.4978,Fatehgarh Sahib,2026-10-29,Very High,40,17,31,Fire Detected
+340,31.4148,75.6795,Jalandhar,2026-10-30,Low,28,77,10,No Fire
+341,31.7237,74.9768,Amritsar,2026-10-21,Moderate,33,52,17,No Fire
+342,30.9905,75.9593,Ludhiana,2026-10-22,High,37,35,24,Fire Detected
+343,30.4301,76.4887,Patiala,2026-10-23,Very High,39,19,30,Fire Detected
+344,30.0838,75.4695,Mansa,2026-10-24,Low,29,72,11,No Fire
+345,30.7582,74.8238,Faridkot,2026-10-25,Moderate,32,50,16,No Fire
+346,31.1994,76.2341,Shahid Bhagat Singh Nagar,2026-10-26,High,36,34,23,Fire Detected
+347,30.4548,75.6382,Barnala,2026-10-27,Very High,40,18,31,Fire Detected
+348,32.4012,75.6968,Pathankot,2026-10-28,Low,28,75,10,No Fire
+349,30.6105,76.0068,Malerkotla,2026-10-29,Moderate,33,53,17,No Fire
+350,30.8339,76.8145,S.A.S. Nagar,2026-10-30,High,37,33,24,No Fire
+351,31.5561,76.0050,Hoshiarpur,2026-10-21,Very High,39,20,30,Fire Detected
+352,31.5524,74.9758,Tarn Taran,2026-10-22,Low,29,74,11,No Fire
+353,30.3266,75.9107,Sangrur,2026-10-23,Moderate,32,52,16,No Fire
+354,31.4728,75.5246,Kapurthala,2026-10-24,High,36,35,23,Fire Detected
+355,30.3065,75.0368,Bathinda,2026-10-25,Very High,40,17,32,Fire Detected
+356,31.0262,74.7233,Firozpur,2026-10-26,Low,28,76,10,No Fire
+357,32.1371,75.5160,Gurdaspur,2026-10-27,Moderate,33,50,17,No Fire
+358,31.0623,76.6230,Rupnagar,2026-10-28,High,37,34,24,No Fire
+359,30.4968,74.1350,Fazilka,2026-10-29,Very High,39,19,30,Fire Detected
+360,30.5684,74.6241,Sri Muktsar Sahib,2026-10-30,Low,29,75,11,No Fire
+361,30.7318,76.5045,Fatehgarh Sahib,2026-10-21,Moderate,32,54,16,No Fire
+362,31.4211,75.6867,Jalandhar,2026-10-22,High,36,33,23,Fire Detected
+363,31.7301,74.9839,Amritsar,2026-10-23,Very High,40,18,31,Fire Detected
+364,30.9969,75.9660,Ludhiana,2026-10-24,Low,28,74,10,No Fire
+365,30.4364,76.4954,Patiala,2026-10-25,Moderate,33,51,17,No Fire
+366,30.0901,75.4762,Mansa,2026-10-26,High,37,35,24,Fire Detected
+367,30.7645,74.8309,Faridkot,2026-10-27,Very High,39,20,30,Fire Detected
+368,31.2057,76.2415,Shahid Bhagat Singh Nagar,2026-10-28,Low,29,73,11,No Fire
+369,30.4611,75.6456,Barnala,2026-10-29,Moderate,32,52,16,No Fire
+370,32.4075,75.7039,Pathankot,2026-10-30,High,36,34,23,Fire Detected
+371,30.6168,76.0135,Malerkotla,2026-10-21,Very High,40,17,32,Fire Detected
+372,30.8404,76.8213,S.A.S. Nagar,2026-10-22,Low,28,75,10,No Fire
+373,31.5627,76.0117,Hoshiarpur,2026-10-23,Moderate,33,49,17,No Fire
+374,31.5590,74.9825,Tarn Taran,2026-10-24,High,37,33,24,Fire Detected
+375,30.3331,75.9180,Sangrur,2026-10-25,Very High,39,19,30,Fire Detected
+376,31.4794,75.5318,Kapurthala,2026-10-26,Low,29,76,11,No Fire
+377,30.3132,75.0440,Bathinda,2026-10-27,Moderate,32,53,16,No Fire
+378,31.0329,74.7304,Firozpur,2026-10-28,High,36,35,23,Fire Detected
+379,32.1434,75.5231,Gurdaspur,2026-10-29,Very High,40,18,31,Fire Detected
+380,31.0687,76.6298,Rupnagar,2026-10-30,Low,28,74,10,No Fire
+381,30.5032,74.1417,Fazilka,2026-10-21,Moderate,33,50,17,No Fire
+382,30.5747,74.6308,Sri Muktsar Sahib,2026-10-22,High,37,34,24,Fire Detected
+383,30.7381,76.5112,Fatehgarh Sahib,2026-10-23,Very High,39,20,30,Fire Detected
+384,31.4274,75.6939,Jalandhar,2026-10-24,Low,29,75,11,No Fire
+385,31.7364,74.9910,Amritsar,2026-10-25,Moderate,32,52,16,No Fire
+386,31.0032,75.9727,Ludhiana,2026-10-26,High,36,34,23,Fire Detected
+387,30.4427,76.5021,Patiala,2026-10-27,Very High,40,17,32,Fire Detected
+388,30.0965,75.4830,Mansa,2026-10-28,Low,28,76,10,No Fire
+389,30.7708,74.8379,Faridkot,2026-10-29,Moderate,33,50,17,No Fire
+390,31.2120,76.2488,Shahid Bhagat Singh Nagar,2026-10-30,High,37,34,24,Fire Detected
+391,30.4675,75.6529,Barnala,2026-10-21,Very High,39,20,30,Fire Detected
+392,32.4139,75.7112,Pathankot,2026-10-22,Low,29,74,11,No Fire
+393,30.6231,76.0202,Malerkotla,2026-10-23,Moderate,32,53,16,No Fire
+394,30.8467,76.8281,S.A.S. Nagar,2026-10-24,High,36,35,23,Fire Detected
+395,31.5689,76.0184,Hoshiarpur,2026-10-25,Very High,40,18,31,Fire Detected
+396,31.5652,74.9892,Tarn Taran,2026-10-26,Low,28,75,10,No Fire
+397,30.3396,75.9253,Sangrur,2026-10-27,Moderate,33,49,17,No Fire
+398,31.4859,75.5390,Kapurthala,2026-10-28,High,37,34,24,Fire Detected
+399,30.3199,75.0512,Bathinda,2026-10-29,Very High,39,20,30,Fire Detected
+400,31.0395,74.7375,Firozpur,2026-10-30,Low,29,73,11,No Fire
+401,32.1497,75.5303,Gurdaspur,2026-10-21,Moderate,32,52,16,No Fire
+402,31.0750,76.6370,Rupnagar,2026-10-22,High,36,34,23,Fire Detected
+403,30.5096,74.1485,Fazilka,2026-10-23,Very High,40,17,32,Fire Detected
+404,30.5810,74.6375,Sri Muktsar Sahib,2026-10-24,Low,28,76,10,No Fire
+405,30.7444,76.5179,Fatehgarh Sahib,2026-10-25,Moderate,33,50,17,No Fire
+406,31.4337,75.7001,Jalandhar,2026-10-26,High,37,35,24,Fire Detected
+407,31.7427,74.9979,Amritsar,2026-10-27,Very High,39,19,30,Fire Detected
+408,31.0095,75.9794,Ludhiana,2026-10-28,Low,29,74,11,No Fire
+409,30.4490,76.5088,Patiala,2026-10-29,Moderate,32,53,16,No Fire
+410,30.1028,75.4897,Mansa,2026-10-30,High,36,35,23,Fire Detected
+411,30.7771,74.8448,Faridkot,2026-10-21,Very High,40,18,31,Fire Detected
+412,31.2183,76.2559,Shahid Bhagat Singh Nagar,2026-10-22,Low,28,75,10,No Fire
+413,30.4738,75.6597,Barnala,2026-10-23,Moderate,33,51,17,No Fire
+414,32.4202,75.7184,Pathankot,2026-10-24,High,37,34,24,Fire Detected
+415,30.6294,76.0269,Malerkotla,2026-10-25,Very High,39,20,30,Fire Detected
+416,30.8530,76.8349,S.A.S. Nagar,2026-10-26,Low,29,73,11,No Fire
+417,31.5752,76.0251,Hoshiarpur,2026-10-27,Moderate,32,52,16,No Fire
+418,31.5715,74.9959,Tarn Taran,2026-10-28,High,36,34,23,Fire Detected
+419,30.3458,75.9326,Sangrur,2026-10-29,Very High,40,17,32,Fire Detected
+420,31.4921,75.5461,Kapurthala,2026-10-30,Low,28,76,10,No Fire
+421,30.3265,75.0584,Bathinda,2026-10-21,Moderate,33,50,17,No Fire
+422,31.0462,74.7446,Firozpur,2026-10-22,High,37,35,24,Fire Detected
+423,32.1560,75.5374,Gurdaspur,2026-10-23,Very High,39,19,30,Fire Detected
+424,31.0814,76.6441,Rupnagar,2026-10-24,Low,29,74,11,No Fire
+425,30.5160,74.1552,Fazilka,2026-10-25,Moderate,32,53,16,No Fire
+426,30.5873,74.6442,Sri Muktsar Sahib,2026-10-26,High,36,35,23,Fire Detected
+427,30.7507,76.5246,Fatehgarh Sahib,2026-10-27,Very High,40,18,31,Fire Detected
+428,31.4400,75.7079,Jalandhar,2026-10-28,Low,28,75,10,No Fire
+429,31.7490,75.0057,Amritsar,2026-10-29,Moderate,33,51,17,No Fire
+430,31.0158,75.9861,Ludhiana,2026-10-30,High,37,34,24,Fire Detected
+431,30.4553,76.5155,Patiala,2026-10-21,Very High,39,20,30,Fire Detected
+432,30.1091,75.4963,Mansa,2026-10-22,Low,29,76,11,No Fire
+433,30.7834,74.8518,Faridkot,2026-10-23,Moderate,32,52,16,No Fire
+434,31.2246,76.2632,Shahid Bhagat Singh Nagar,2026-10-24,High,36,34,23,Fire Detected
+435,30.4801,75.6664,Barnala,2026-10-25,Very High,40,17,32,Fire Detected
+436,32.4265,75.7257,Pathankot,2026-10-26,Low,28,74,10,No Fire
+437,30.6357,76.0336,Malerkotla,2026-10-27,Moderate,33,50,17,No Fire
+438,30.8593,76.8417,S.A.S. Nagar,2026-10-28,High,37,35,24,Fire Detected
+439,31.5814,76.0318,Hoshiarpur,2026-10-29,Very High,39,19,30,Fire Detected
+440,31.5777,75.0026,Tarn Taran,2026-10-30,Low,29,74,11,No Fire
+441,30.3521,75.9399,Sangrur,2026-10-21,Moderate,32,53,16,No Fire
+442,31.4983,75.5533,Kapurthala,2026-10-22,High,36,35,23,Fire Detected
+443,30.3329,75.0655,Bathinda,2026-10-23,Very High,40,18,31,Fire Detected
+444,31.0529,74.7517,Firozpur,2026-10-24,Low,28,76,10,No Fire
+445,32.1623,75.5445,Gurdaspur,2026-10-25,Moderate,33,51,17,No Fire
+446,31.0876,76.6512,Rupnagar,2026-10-26,High,37,34,24,Fire Detected
+447,30.5223,74.1620,Fazilka,2026-10-27,Very High,39,20,30,Fire Detected
+448,30.5936,74.6510,Sri Muktsar Sahib,2026-10-28,Low,29,75,11,No Fire
+449,30.7570,76.5313,Fatehgarh Sahib,2026-10-29,Moderate,32,52,16,No Fire
+450,31.4463,75.7145,Jalandhar,2026-10-30,High,36,34,23,Fire Detected
+451,31.7553,75.0127,Amritsar,2026-10-21,Very High,40,17,32,Fire Detected
+452,31.0221,75.9930,Ludhiana,2026-10-22,Low,28,76,10,No Fire
+453,30.4616,76.5222,Patiala,2026-10-23,Moderate,33,50,17,No Fire
+454,30.1154,75.5030,Mansa,2026-10-24,High,37,35,24,Fire Detected
+455,30.7897,74.8589,Faridkot,2026-10-25,Very High,39,19,30,Fire Detected
+456,31.2309,76.2705,Shahid Bhagat Singh Nagar,2026-10-26,Low,29,74,11,No Fire
+457,30.4864,75.6731,Barnala,2026-10-27,Moderate,32,53,16,No Fire
+458,32.4329,75.7320,Pathankot,2026-10-28,High,36,35,23,Fire Detected
+459,30.6420,76.0403,Malerkotla,2026-10-29,Very High,40,18,31,Fire Detected
+460,30.8656,76.8485,S.A.S. Nagar,2026-10-30,Low,28,74,10,No Fire
+461,31.5876,76.0385,Hoshiarpur,2026-10-21,Moderate,33,51,17,No Fire
+462,31.5839,75.0093,Tarn Taran,2026-10-22,High,37,34,24,Fire Detected
+463,30.3583,75.9461,Sangrur,2026-10-23,Very High,39,20,30,Fire Detected
+464,31.5045,75.5605,Kapurthala,2026-10-24,Low,29,73,11,No Fire
+465,30.3392,75.0727,Bathinda,2026-10-25,Moderate,32,52,16,No Fire
+466,31.0595,74.7588,Firozpur,2026-10-26,High,36,34,23,Fire Detected
+467,32.1686,75.5517,Gurdaspur,2026-10-27,Very High,40,17,32,Fire Detected
+468,31.0938,76.6580,Rupnagar,2026-10-28,Low,28,75,10,No Fire
+469,30.5286,74.1687,Fazilka,2026-10-29,Moderate,33,50,17,No Fire
+470,30.5999,74.6577,Sri Muktsar Sahib,2026-10-30,High,37,35,24,Fire Detected
+471,30.7633,76.5380,Fatehgarh Sahib,2026-10-21,Very High,39,19,30,Fire Detected
+472,31.4526,75.7212,Jalandhar,2026-10-22,Low,29,74,11,No Fire
+473,31.7616,75.0196,Amritsar,2026-10-23,Moderate,32,53,16,No Fire
+474,31.0284,76.0000,Ludhiana,2026-10-24,High,36,35,23,Fire Detected
+475,30.4680,76.5290,Patiala,2026-10-25,Very High,40,18,31,Fire Detected
+476,30.1217,75.5097,Mansa,2026-10-26,Low,28,75,10,No Fire
+477,30.7960,74.8659,Faridkot,2026-10-27,Moderate,33,51,17,No Fire
+478,31.2372,76.2778,Shahid Bhagat Singh Nagar,2026-10-28,High,37,34,24,Fire Detected
+479,30.4927,75.6800,Barnala,2026-10-29,Very High,39,20,30,Fire Detected
+480,32.4392,75.7383,Pathankot,2026-10-30,Low,29,74,11,No Fire
+481,30.6483,76.0470,Malerkotla,2026-10-21,Moderate,32,52,16,No Fire
+482,30.8719,76.8553,S.A.S. Nagar,2026-10-22,High,36,34,23,Fire Detected
+483,31.5938,76.0452,Hoshiarpur,2026-10-23,Very High,40,17,32,Fire Detected
+484,31.5901,75.0160,Tarn Taran,2026-10-24,Low,28,76,10,No Fire
+485,30.3645,75.9526,Sangrur,2026-10-25,Moderate,33,50,17,No Fire
+486,31.5107,75.5677,Kapurthala,2026-10-26,High,37,35,24,Fire Detected
+487,30.3458,75.0799,Bathinda,2026-10-27,Very High,39,19,30,Fire Detected
+488,31.0662,74.7659,Firozpur,2026-10-28,Low,29,74,11,No Fire
+489,32.1749,75.5588,Gurdaspur,2026-10-29,Moderate,32,53,16,No Fire
+490,31.1001,76.6649,Rupnagar,2026-10-30,High,36,35,23,Fire Detected
+491,30.5349,74.1755,Fazilka,2026-10-21,Very High,40,18,31,Fire Detected
+492,30.6062,74.6644,Sri Muktsar Sahib,2026-10-22,Low,28,74,10,No Fire
+493,30.7696,76.5447,Fatehgarh Sahib,2026-10-23,Moderate,33,50,17,No Fire
+494,31.4589,75.7279,Jalandhar,2026-10-24,High,37,34,24,Fire Detected
+495,31.7679,75.0265,Amritsar,2026-10-25,Very High,39,20,30,Fire Detected
+496,31.0347,76.0067,Ludhiana,2026-10-26,Low,29,75,11,No Fire
+497,30.4742,76.5357,Patiala,2026-10-27,Moderate,32,52,16,No Fire
+498,30.1280,75.5163,Mansa,2026-10-28,High,36,34,23,Fire Detected
+499,30.8023,74.8729,Faridkot,2026-10-29,Very High,40,17,32,Fire Detected
+500,31.2435,76.2842,Shahid Bhagat Singh Nagar,2026-10-30,Low,28,76,10,No Fire
+501,30.4989,75.6868,Barnala,2026-10-31,Moderate,33,51,17,No Fire
+502,31.6348,74.8812,Amritsar,2026-11-01,High,36,34,22,Fire Detected
